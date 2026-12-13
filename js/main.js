@@ -1,6 +1,6 @@
 /* ========================================
    IDNX Portfolio — Main JavaScript
-   Asep Saepullah | saepullrock.tech
+   Asep Saepullah | idnx.my.id
    ======================================== */
 
 document.addEventListener('DOMContentLoaded', () => {
