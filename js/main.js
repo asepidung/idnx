@@ -418,7 +418,7 @@ function initProjectModal() {
     tags.replaceChildren(...[...card.querySelectorAll('.project-card__tags .tag')].map(t => t.cloneNode(true)));
 
     actions.replaceChildren();
-    if (card.dataset.url) actions.append(linkButton(card.dataset.url, 'Lihat Demo ↗', true));
+    if (card.dataset.url) actions.append(linkButton(card.dataset.url, 'Lihat situs ↗', true));
     if (card.dataset.repo) actions.append(linkButton(card.dataset.repo, 'Source Code ↗', false));
     actions.hidden = actions.childElementCount === 0;
 
